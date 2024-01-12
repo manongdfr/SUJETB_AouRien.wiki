@@ -1,0 +1,77 @@
+# Arborescence
+
+Ce répositoire est composé de plusiueurs dossiers, dont:
+
+**- ListeExamens**: 
+Ce dossier contient tous les fichiers GIFT crées à l'aide du programme, ainsi qu'un autre fichier, ListToQ.txt avec l'ensemble des questions contenues dans le dossier SujetB_data.
+
+**- ListeGraphs**: 
+Ce dossier contient tous les graphs crées à l'aide du programme, en format HTML en utilisant la librairie vega-lite.
+
+**- ListeVCARD**: 
+Ce dossier contient tous les fichiers VCARD crées à l'aide du programme.
+
+**- SPEC_GL02**: 
+Ce dossier contient tout le nécessaire pour que le programme fonctionne:
+
+![image](https://github.com/manongdfr/SUJETB_AouRien/assets/117841149/2ae4affa-f59e-4622-913d-dba9eaa6a2cb)
+
+`main.js` est le fichier à executer avec node pour initier le programme.
+Ce programme utilise jasmine pour les tests de qualité.
+
+**- SujetB_data**: 
+Ce dossier contient la banque d'examens, contenant tous les documents à parser.
+
+# Structure
+`main.js` est le fichier principal à executer.
+
+Il fonctionne grâce à l'utilisation d'un switch/case, dans la fonction traiterOption().
+Cette fonction déclenche une fonction contenue dans un autre fichier du programme, selon sa spécification.
+
+Par exemple, entrer "2" fait déclencher select_question(), situé dans le fichier select_question.js. Ceci est fait grâce à un export à la fin de ce fichier, qui est importé dans le fichier `main.js`: 
+`module.exports = select_questions;`
+
+
+# Fonctions
+
+### `traiterOption(ChoixOption)`:
+Entrées:  
+* ChoixOption (int)
+
+Sortie: Pas de sortie.
+
+Fonction d'usage: Déclencher la fonction choisie par l'utilisateur dans le CLI.
+
+### `select_questions()`:
+Entrées: Aucune.
+
+Sortie: Aucune.
+
+Fonction d'usage: Cette fonction guide l'utilisateur à travers le processus de sélection de questions. Elle permet à l'utilisateur de rechercher des questions en spécifiant un tag et/ou une chaîne de caractères, affiche les résultats de la recherche, puis permet à l'utilisateur de sélectionner des questions en spécifiant les index des questions à choisir. Les questions sélectionnées sont stockées dans un tableau. Une fois la sélection terminée, l'utilisateur a la possibilité de créer un examen avec les questions sélectionnées ou de passer un examen.
+
+### `demanderUneReponse(question)`:
+Entrées:
+* question (string) - La question posée à l'utilisateur.
+
+Sortie: Promise résolue avec la réponse de l'utilisateur.
+
+Fonction d'usage: Cette fonction utilise l'interface de lecture (readline) pour poser une question à l'utilisateur de manière asynchrone. Elle renvoie une Promise qui est résolue avec la réponse de l'utilisateur lorsque celui-ci fournit une réponse.
+
+### `examen(tableauDeDonnees)`:
+Entrées:
+* tableauDeDonnees (Array) - Un tableau d'objets contenant des données relatives aux questions (tag, questionText, reponses).
+
+Sortie: String - Une chaîne de caractères représentant les questions du tableau formatées pour le format GIFT.
+
+Fonction d'usage: Cette fonction prend un tableau de données sur les questions, le formate selon les spécifications du format GIFT (General Import Format Technology), et retourne la chaîne résultante.
+
+### `pass_exam(tableau)`:
+Entrées:
+* tableau (Array) - Un tableau d'objets contenant des données relatives aux questions (tag, questionText, reponses).
+
+Sortie: Aucune.
+
+Fonction d'usage: Cette fonction permet à l'utilisateur de passer un examen avec les questions fournies dans le tableau. Les questions sont présentées dans un ordre aléatoire, et l'utilisateur est invité à répondre à chaque question. Le nombre de bonnes et de mauvaises réponses est suivi et affiché à la fin de l'examen.
+
+
+
