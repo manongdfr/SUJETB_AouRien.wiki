@@ -2,12 +2,9 @@
 
 # Sommaire
 
-* [Cahier de recette (Acceptance Testing plan Results)](https://github.com/manongdfr/SUJETB_AouRien/wiki/Cahier-de-recette-(Acceptance-Testing-plan---Results))
+[Cahier de recette (Acceptance Testing plan Results)](https://github.com/manongdfr/SUJETB_AouRien/wiki/Cahier-de-recette-(Acceptance-Testing-plan---Results))
 
-* [Guide Développeur](https://github.com/manongdfr/SUJETB_AouRien/wiki/Guide-D%C3%* [Cahier de recette (Acceptance Testing plan Results)](https://github.com/manongdfr/SUJETB_AouRien/wiki/Cahier-de-recette-(Acceptance-Testing-plan---Results))
-
-* [Guide Développeur](https://github.com/manongdfr/SUJETB_AouRien/wiki/Guide-D%C3%A9veloppeur)
-A9veloppeur)
+[Guide Développeur](https://github.com/manongdfr/SUJETB_AouRien/wiki/Guide-D%C3%A9veloppeur)
 
 # Pour commencer:
 Pour exécuter correctement le logiciel répondant aux demandes du projet B de GL02, suivez les étapes ci-dessous :
