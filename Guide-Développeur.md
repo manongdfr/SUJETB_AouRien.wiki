@@ -1,6 +1,6 @@
 # Arborescence
 
-Ce répositoire est composé de plusiueurs dossiers, dont:
+Ce dépôt est composé de plusieurs dossiers, dont:
 
 **- ListeExamens**: 
 Ce dossier contient tous les fichiers GIFT crées à l'aide du programme, ainsi qu'un autre fichier, ListToQ.txt avec l'ensemble des questions contenues dans le dossier SujetB_data.
