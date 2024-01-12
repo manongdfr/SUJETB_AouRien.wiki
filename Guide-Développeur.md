@@ -33,6 +33,14 @@ Par exemple, entrer "2" fait déclencher select_question(), situé dans le fichi
 
 
 # Fonctions
+### `traiterOption(ChoixOption)`:
+Entrées:  
+* ChoixOption (int)
+
+Sortie: Pas de sortie.
+
+Fonction d'usage: Déclencher la fonction choisie par l'utilisateur dans le CLI.
+
 ### `recherche(keyword, tag, tab)`:
 Entrées:
 * `keyword` (string): Le mot-clé à rechercher dans le texte des questions.
@@ -53,13 +61,6 @@ console.table(resultatsRecherche);
 
 Note: Assurez-vous que le module 'utilis' est correctement importé et que le chemin vers le fichier JSON est spécifié correctement dans la constante `cheminVersFichierJSON`.
 
-### `traiterOption(ChoixOption)`:
-Entrées:  
-* ChoixOption (int)
-
-Sortie: Pas de sortie.
-
-Fonction d'usage: Déclencher la fonction choisie par l'utilisateur dans le CLI.
 
 ### `select_questions()`:
 Entrées: Aucune.
