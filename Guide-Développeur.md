@@ -93,5 +93,32 @@ Sortie: Aucune.
 
 Fonction d'usage: Cette fonction permet à l'utilisateur de passer un examen avec les questions fournies dans le tableau. Les questions sont présentées dans un ordre aléatoire, et l'utilisateur est invité à répondre à chaque question. Le nombre de bonnes et de mauvaises réponses est suivi et affiché à la fin de l'examen.
 
+### `GenerateurVCARD(Prenom, Nom, NumTel, Email, Addresse, DateNaissance, Langue, Genre, nomFichier, cheminRepertoire)`:
+
+Entrées:
+* `Prenom` (string): Prénom de la personne. (Par défaut: "PrenomInconnu")
+* `Nom` (string): Nom de la personne. (Par défaut: "NomInconnu")
+* `NumTel` (string): Numéro de téléphone de la personne.
+* `Email` (string): Adresse e-mail de la personne.
+* `Addresse` (string): Adresse de la personne.
+* `DateNaissance` (string): Date de naissance de la personne.
+* `Langue` (string): Langue préférée de la personne.
+* `Genre` (string): Genre de la personne.
+* `nomFichier` (string): Nom du fichier dans lequel la VCARD sera sauvegardée.
+* `cheminRepertoire` (string): Chemin du répertoire où le fichier VCARD sera sauvegardé.
+
+Sortie:
+* `ContenuVCard` (string): Contenu de la VCARD générée.
+
+Fonction d'usage:
+Génère une VCARD avec les informations fournies et la sauvegarde dans un fichier, si spécifié. Retourne le contenu de la VCARD générée.
+
+**Exemple:**
+```javascript
+GenerateurVCARD("Bernard", "Tapie", "123456789", "bernard.tapie@email.com", "123 Main St", "1990-01-01", "fr", "male", "bernardtapie.vcf", "/path/to/directory");
+```
+
+Dans cet exemple, une VCARD serait générée avec les informations fournies et sauvegardée dans un fichier nommé "bernardtapie.vcf" dans le répertoire spécifié.
+
 
 
