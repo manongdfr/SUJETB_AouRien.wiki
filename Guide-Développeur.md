@@ -33,6 +33,25 @@ Par exemple, entrer "2" fait déclencher select_question(), situé dans le fichi
 
 
 # Fonctions
+### `recherche(keyword, tag, tab)`:
+Entrées:
+* `keyword` (string): Le mot-clé à rechercher dans le texte des questions.
+* `tag` (string): Le tag à rechercher dans la liste des tags des questions.
+* `tab` (array, facultatif): Tableau d'objets représentant les questions. Par défaut, il est extrait d'un fichier JSON à l'aide de la fonction `json_to_tab` du module 'utilis'.
+
+Sorties:
+* (array|string): Un tableau d'objets représentant les questions correspondant aux critères de recherche spécifiés. Si aucun résultat n'est trouvé, la fonction renvoie une chaîne indiquant qu'aucun résultat n'a été trouvé.
+
+Fonction d'usage: 
+Effectue une recherche dans le tableau de questions en fonction des critères spécifiés (mot-clé et/ou tag), renvoyant les questions correspondantes sous la forme d'un tableau d'objets. Si aucun résultat n'est trouvé, renvoie un message d'erreur.
+
+**Exemple:**
+```javascript
+const resultatsRecherche = recherche("JavaScript", "programmation", tableauDeQuestions);
+console.table(resultatsRecherche);
+```
+
+Note: Assurez-vous que le module 'utilis' est correctement importé et que le chemin vers le fichier JSON est spécifié correctement dans la constante `cheminVersFichierJSON`.
 
 ### `traiterOption(ChoixOption)`:
 Entrées:  
